@@ -1,5 +1,15 @@
 # 「 endr 」「 DEVELOPMENT STATUS 」
 
+## Current status, December 2, 2026
+
+**Built and tested.** Mission Assurance Lab checks synthetic draft policies for consistency through a validator and a read-only command-line interface. The October 5 recordings include the exact JSON input and result for each case. The [consistent draft](https://www.endrhq.com/mission-assurance-lab?example=consistent) requires a pause when the approval link fails and bars any expansion of scope. The [rejected draft](https://www.endrhq.com/mission-assurance-lab?example=rejected) breaks both rules. Neither check grants authority.
+
+**Planned.** The [evaluation protocol](https://www.endrhq.com/mission-contract#note-protocol) calls for six synthetic cases across three configurations and two communications conditions. Scenario comparison, independent authority evaluation, evidence reports and replay remain planned.
+
+The September 26 operating rules retired the G0 to G9 gates, the unassigned-reviewer requirement and the former maturity vocabulary. Synthetic, software-only development proceeds on founder authority. The entries below preserve the September evidence and decisions as recorded at the time.
+
+## September 2026 record
+
 **Evidence reviewed: September 4, 2026**
 
 **Public profile revision: September 23, 2026**
@@ -37,7 +47,7 @@ Human authority is a design requirement: agents receive bounded permissions, con
 
 ## 「 04 」「 SEPTEMBER 21 FOUNDATION ADDENDUM 」
 
-The independent, private [Mission Assurance Lab repository](https://github.com/endrhq/mission-assurance-lab) now contains a read-only Python CLI, draft-contract consistency checks, synthetic fixtures, and repository tests. Its initial hosted checks passed on Python 3.11–3.13. This updates the repository-tooling row of the September 4 inventory; it does not replace that dated review or establish a mission simulation.
+The independent, private repository for [Mission Assurance Lab](https://www.endrhq.com/mission-assurance-lab) now contains a read-only Python CLI, draft-contract consistency checks, synthetic fixtures, and repository tests. Its initial hosted checks passed on Python 3.11–3.13. This updates the repository-tooling row of the September 4 inventory; it does not replace that dated review or establish a mission simulation.
 
 The September 21 company/product clarification defines M.A.L. as endr’s first product for engineering acceptance and regression evidence. Runtime authority enforcement, fault simulation, operator controls, replay, edge execution, hardware and field validation remain without implementation or qualifying results in this record. G0 remains open and required reviewers are unassigned. The profile’s new schematic panels are conceptual illustrations, not live data.
 

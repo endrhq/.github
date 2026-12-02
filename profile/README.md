@@ -1,5 +1,8 @@
-<a href="https://www.endrhq.com">
-  <img src="https://raw.githubusercontent.com/endrhq/.github/main/profile/brand-identity-v3/coastal-banner.png" alt="endr Inter identity over the Pacific Northwest coast." width="100%">
+<a href="https://www.endrhq.com/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/endrhq/.github/eb2dc928e83865516928adc1a2bebdc0a62dbc4c/profile/brand-identity-v3/%5Bendr%5D%5Basset%5D%5Bcoastal-banner-inter-1024%5D.webp">
+    <img src="https://raw.githubusercontent.com/endrhq/.github/eb2dc928e83865516928adc1a2bebdc0a62dbc4c/profile/brand-identity-v3/%5Bendr%5D%5Basset%5D%5Bcoastal-banner-inter-1536%5D.webp" alt="Visit the endr website" width="100%">
+  </picture>
 </a>
 
 ## Company Brief
@@ -10,17 +13,24 @@ Our engineering approach centers on explicit authority, bounded behavior, and ev
 
 ## Mission Assurance
 
-**Mission Assurance Lab (M.A.L.)** focuses on a core engineering question: does a change to an agent workflow preserve its task requirements and authority limits under defined faults?
+[Mission Assurance Lab (M.A.L.)](https://www.endrhq.com/mission-assurance-lab) asks whether a change to an agent workflow preserves its task requirements and human authority limits when communications fail.
 
-Engineering acceptance requires reproducible comparisons, attributable decisions, and an accountable human review.
+**Built and tested.** The draft-contract validator and read-only command-line interface check synthetic policies for consistency. The October 5 recordings show the exact inputs and results for a [consistent draft](https://www.endrhq.com/mission-assurance-lab?example=consistent) and a [rejected draft](https://www.endrhq.com/mission-assurance-lab?example=rejected). The rejected draft permits continued work and broader permissions after the approval link fails. The validator flags both conflicts. Neither check grants authority.
 
-**Systems research / Mission Assurance Lab**
+**Planned evaluation.** The [evaluation protocol](https://www.endrhq.com/mission-contract#note-protocol) calls for six synthetic cases.
+
+1. Define the task, the permissions people grant and the change under review.
+2. Compare a baseline, a reference configuration and the proposed change, each with normal communications and with a timed loss and restoration of the approval link.
+3. Replay the recorded events and give a human reviewer the evidence to decide whether the change should advance.
+
+<details>
+<summary>View the planned evaluation diagram</summary>
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"fontFamily":"Inter, Arial, sans-serif","fontSize":"18px","primaryColor":"#19242c","primaryTextColor":"#e9edf0","primaryBorderColor":"#5a6a76","lineColor":"#9aada5","clusterBkg":"#111920","clusterBorder":"#384852","titleColor":"#c2ccd2","edgeLabelBackground":"#0d1117"},"htmlLabels":false,"flowchart":{"htmlLabels":false,"curve":"stepAfter","nodeSpacing":24,"rankSpacing":32,"padding":16,"subGraphTitleMargin":{"top":12,"bottom":20}}}}%%
 flowchart TB
-    accTitle: endr — Systems research architecture
-    accDescr: Three layers show experiment setup, the evaluation harness, and evidence with human review. Requests are evaluated independently against human-defined authority. Synthetic requests, decisions, and observed effects feed comparison and replay.
+    accTitle: Planned Mission Assurance Lab evaluation
+    accDescr: The planned design connects synthetic scenario setup to three workflows. An independent evaluator would check requests against human-defined permissions. Recorded decisions and effects would support comparison, replay and human review.
 
     subgraph SETUP["01 / EXPERIMENT SETUP"]
         direction LR
@@ -54,9 +64,7 @@ flowchart TB
     style WORKFLOWS fill:#17221e,stroke:#62756a,color:#c8d6cc
 ```
 
-The harness compares baseline, reference, and candidate workflows under matched synthetic scenarios and declared faults. Human authority defines the evaluator’s bounds. Requests, decisions, and observed effects feed comparison and replay; human review determines the next run.
-
-*Conceptual research architecture · Synthetic scenarios · Lost links never expand authority.*
+</details>
 
 ## Command Principles
 
