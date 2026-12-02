@@ -1,7 +1,7 @@
 <a href="https://www.endrhq.com/">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/endrhq/.github/eb2dc928e83865516928adc1a2bebdc0a62dbc4c/profile/brand-identity-v3/%5Bendr%5D%5Basset%5D%5Bcoastal-banner-inter-1024%5D.webp">
-    <img src="https://raw.githubusercontent.com/endrhq/.github/eb2dc928e83865516928adc1a2bebdc0a62dbc4c/profile/brand-identity-v3/%5Bendr%5D%5Basset%5D%5Bcoastal-banner-inter-1536%5D.webp" alt="Visit the endr website" width="100%">
+    <source media="(max-width: 600px)" srcset="https://pbs.twimg.com/profile_banners/1699602984697724928/1794636923/1080x360">
+    <img src="https://pbs.twimg.com/profile_banners/1699602984697724928/1794636923/1500x500" alt="Visit the endr website" width="100%">
   </picture>
 </a>
 

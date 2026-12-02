@@ -4,7 +4,9 @@ GitHub displays `profile/README.md` from the public `endrhq/.github` repository 
 
 ## Identity and contact
 
-Use lowercase **endr** for the organization name and ordinary, unnumbered Markdown headings. The coastal banner carries the outlined Inter wordmark. Both READMEs use commit-pinned WebP copies of the coastal artwork served on the company website. Screens up to 600 pixels wide receive the 1024-pixel image. Wider screens receive the 1536-pixel image. When replacing the artwork, publish both sizes together and update both references. Its alternative text, “Visit the endr website”, names the link destination. The three 32-pixel contact icons retain their commit-pinned SVGs and descriptive names for the website, email and X links. [Phone WebP](<./profile/brand-identity-v3/[endr][asset][coastal-banner-inter-1024].webp>) · [Desktop WebP](<./profile/brand-identity-v3/[endr][asset][coastal-banner-inter-1536].webp>) · [Original coastal PNG](./profile/brand-identity-v3/coastal-banner.png)
+Use lowercase **endr** for the organization name and ordinary, unnumbered Markdown headings. The GitHub banner shows four running horses and the U.S. flag. Both READMEs use the same static, unletterboxed photograph published on endr’s X profile. The versioned image URLs keep the selected artwork stable across edits to the README. Screens up to 600 pixels wide receive the 1080 × 360 JPEG. Wider screens receive the 1500 × 500 JPEG. Keep the full composition, including the icon and copyright, when changing the banner. Its alternative text, “Visit the endr website”, identifies the link destination. [Phone banner](https://pbs.twimg.com/profile_banners/1699602984697724928/1794636923/1080x360) · [Desktop banner](https://pbs.twimg.com/profile_banners/1699602984697724928/1794636923/1500x500) · [Company X profile](https://x.com/endrhq)
+
+The three 32-pixel contact icons retain their commit-pinned SVGs and descriptive names for the website, email and X links. The company website uses its coastal opening. [Website](https://www.endrhq.com/)
 
 ## Mission Assurance Lab
 
