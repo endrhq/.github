@@ -10,7 +10,7 @@ Use lowercase **endr** for the organization name and ordinary, unnumbered Markdo
 
 Link claims to public evidence where readers encounter them. The October 5 recordings show the validator checking two synthetic policy drafts. The evaluator protocol describes a planned comparison across six cases. Keep those scopes explicit and date evidence reviews against the underlying work. [Consistent draft](https://www.endrhq.com/mission-assurance-lab?example=consistent) · [Rejected draft](https://www.endrhq.com/mission-assurance-lab?example=rejected) · [Evaluator protocol](https://www.endrhq.com/mission-contract#note-protocol) · [Dated status record](<./[endr][repository][profile-status].md>)
 
-Keep the three-step summary visible above the expandable Mermaid diagram. Explain who sets the task and authority limits, how workflows would be compared in simulation, and how a person would review the evidence before deciding whether a change should advance. Keep the diagram's accessible title and description.
+Keep the three-step summary visible above the expandable Mermaid diagram. Explain who sets the task and authority limits, how workflows would be compared in simulation, and how a person would review the evidence before deciding whether a change should advance. Keep the diagram's accessible title and description. When the Mermaid changes, refresh the [standalone diagram](<./profile/brand-identity-v3/[endr][asset][evaluation-diagram].svg>) from the same source. The full-size link gives phone readers an unobstructed view of every label.
 
 ## Checking a revision
 

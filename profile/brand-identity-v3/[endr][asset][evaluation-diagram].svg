@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="748" height="1070" viewBox="-36 -36 748 1070" role="img" aria-labelledby="title" aria-describedby="desc" font-family="Helvetica, Arial, sans-serif" font-size="18">
+  <title id="title">Planned Mission Assurance Lab evaluation</title>
+  <desc id="desc">The planned design connects synthetic scenario setup to three workflows. An independent evaluator would check requests against human-defined permissions. Recorded decisions and effects would support comparison, replay and human review.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto">
+      <path d="M0 0L11.5 7L0 14Z" fill="#9aada5" />
+    </marker>
+  </defs>
+  <rect x="-36" y="-36" width="748" height="1070" fill="#0d1117" />
+  <g id="clusters">
+    <g id="evidence">
+      <rect x="62" y="809.2" width="552" height="176.4" fill="#111920" stroke="#6e818c" />
+      <text text-anchor="middle" fill="#c2ccd2">
+        <tspan x="347.352" y="839.2">03 / EVIDENCE &amp; REVIEW</tspan>
+      </text>
+    </g>
+    <g id="harness">
+      <rect x="12" y="228.4" width="652" height="540.8" fill="#111920" stroke="#6e818c" />
+      <text text-anchor="middle" fill="#c2ccd2">
+        <tspan x="350.321" y="258.4">02 / EVALUATION HARNESS</tspan>
+      </text>
+    </g>
+    <g id="setup">
+      <rect x="62" y="12" width="552" height="176.4" fill="#111920" stroke="#6e818c" />
+      <text text-anchor="middle" fill="#c2ccd2">
+        <tspan x="349.516" y="42">01 / EXPERIMENT SETUP</tspan>
+      </text>
+    </g>
+    <g id="workflows">
+      <rect x="36" y="276.4" width="604" height="117" fill="#17221e" stroke="#819689" />
+      <text text-anchor="middle" fill="#c2ccd2">
+        <tspan x="346.469" y="306.4">WORKFLOWS</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="connections" fill="none" stroke="#9aada5" stroke-width="1.5" marker-end="url(#arrow)">
+    <path id="baseline-to-evaluator" d="M540,369.4L540,403.4L540,426.329Q540,433.4 532.929,433.4L377.671,433.4Q370.6,433.4 370.6,440.471L370.6,459.4" />
+    <path id="reference-to-evaluator" d="M338,369.4L338,403.4L338,459.4" />
+    <path id="candidate-to-evaluator" d="M136,369.4L136,403.4L136,426.329Q136,433.4 143.071,433.4L298.329,433.4Q305.4,433.4 305.4,440.471L305.4,459.4" />
+    <path id="evaluator-to-state" d="M338,567.8L338,636.8" />
+    <path id="ledger-to-analysis" d="M238,909.4L258,909.4" />
+    <path id="analysis-to-review" d="M414,909.4L434,909.4" />
+    <path id="setup-to-harness" d="M338,188.4L338,224.4" />
+    <path id="harness-to-evidence" d="M338,769.2L338,805.2" />
+  </g>
+  <g id="edge-label">
+    <rect x="255" y="607.8" width="165.25" height="25" fill="#0d1117" />
+    <text text-anchor="middle" fill="#e9edf0">
+      <tspan x="337.625" y="626.8">Authorized requests</tspan>
+    </text>
+  </g>
+  <g id="nodes">
+    <g id="scenario">
+      <rect x="86" y="60" width="152" height="104.4" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="162" y="90">Scenario</tspan>
+        <tspan x="162" y="109.8">fixture</tspan>
+        <tspan x="162" y="129.6">Tasks / state /</tspan>
+        <tspan x="162" y="149.4">faults</tspan>
+      </text>
+    </g>
+    <g id="manifest">
+      <rect x="262" y="69.9" width="152" height="84.6" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="338" y="99.9">Run manifest</tspan>
+        <tspan x="338" y="119.7">Versions /</tspan>
+        <tspan x="338" y="139.5">seeds</tspan>
+      </text>
+    </g>
+    <g id="authority">
+      <rect x="438" y="60" width="152" height="104.4" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="514" y="90">Human</tspan>
+        <tspan x="514" y="109.8">authority</tspan>
+        <tspan x="514" y="129.6">Bounds /</tspan>
+        <tspan x="514" y="149.4">approvals</tspan>
+      </text>
+    </g>
+    <g id="baseline">
+      <rect x="464" y="324.4" width="152" height="45" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="540" y="354.4">Baseline</tspan>
+      </text>
+    </g>
+    <g id="reference">
+      <rect x="262" y="324.4" width="152" height="45" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="338" y="354.4">Reference</tspan>
+      </text>
+    </g>
+    <g id="candidate">
+      <rect x="60" y="324.4" width="152" height="45" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="136" y="354.4">Candidate</tspan>
+      </text>
+    </g>
+    <g id="evaluator">
+      <rect x="262" y="463.4" width="152" height="104.4" fill="#a8b9a8" stroke="#cfdbcb" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#142119">
+        <tspan x="338" y="493.4">Authority</tspan>
+        <tspan x="338" y="513.2">evaluator</tspan>
+        <tspan x="338" y="533">Independent</tspan>
+        <tspan x="338" y="552.8">boundary</tspan>
+      </text>
+    </g>
+    <g id="state">
+      <rect x="262" y="640.8" width="152" height="104.4" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="338" y="670.8">Synthetic</tspan>
+        <tspan x="338" y="690.6">state</tspan>
+        <tspan x="338" y="710.4">Isolated per</tspan>
+        <tspan x="338" y="730.2">run</tspan>
+      </text>
+    </g>
+    <g id="ledger">
+      <rect x="86" y="857.2" width="152" height="104.4" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="162" y="887.2">Decision</tspan>
+        <tspan x="162" y="907">ledger</tspan>
+        <tspan x="162" y="926.8">Requests /</tspan>
+        <tspan x="162" y="946.6">effects</tspan>
+      </text>
+    </g>
+    <g id="analysis">
+      <rect x="262" y="857.2" width="152" height="104.4" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="338" y="887.2">Comparison +</tspan>
+        <tspan x="338" y="907">replay</tspan>
+        <tspan x="338" y="926.8">Criteria /</tspan>
+        <tspan x="338" y="946.6">state</tspan>
+      </text>
+    </g>
+    <g id="review">
+      <rect x="438" y="867.1" width="152" height="84.6" fill="#19242c" stroke="#81929d" stroke-width="1.5" />
+      <text text-anchor="middle" fill="#e9edf0">
+        <tspan x="514" y="897.1">Human review</tspan>
+        <tspan x="514" y="916.9">Next-run</tspan>
+        <tspan x="514" y="936.7">disposition</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

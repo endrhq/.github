@@ -26,6 +26,8 @@ Our engineering approach centers on explicit authority, bounded behavior, and ev
 <details>
 <summary>View the planned evaluation diagram</summary>
 
+[Open the full-size diagram](https://raw.githubusercontent.com/endrhq/.github/main/profile/brand-identity-v3/%5Bendr%5D%5Basset%5D%5Bevaluation-diagram%5D.svg). Zoom or pan to read individual labels.
+
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"fontFamily":"Inter, Arial, sans-serif","fontSize":"18px","primaryColor":"#19242c","primaryTextColor":"#e9edf0","primaryBorderColor":"#5a6a76","lineColor":"#9aada5","clusterBkg":"#111920","clusterBorder":"#384852","titleColor":"#c2ccd2","edgeLabelBackground":"#0d1117"},"htmlLabels":false,"flowchart":{"htmlLabels":false,"curve":"stepAfter","nodeSpacing":24,"rankSpacing":32,"padding":16,"subGraphTitleMargin":{"top":12,"bottom":20}}}}%%
 flowchart TB
