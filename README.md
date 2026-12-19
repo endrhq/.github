@@ -13,7 +13,7 @@ Regulations follow harm, but engineering can precede it.
 
 ## Mission Assurance Lab
 
-Mission Assurance Lab is endr’s Physical AI Assurance department. It builds Tenal, a machine decision verifier. Tenal runs on real machines. It checks a machine’s consequential decisions against its approved authority. It acts when a decision exceeds that authority, keeps a reviewable record and shows what changed after an update.
+Mission Assurance Lab is endr’s Physical AI Assurance department. It builds Tenal, a machine decision verifier. Tenal is built for real machines. It checks a machine’s consequential decisions against its approved authority, acts when a decision exceeds that authority, keeps a reviewable record and shows what changed after an update.
 
 Our work addresses the needs of operators in defense, public safety, security and commercial robotics.
 

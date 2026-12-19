@@ -12,7 +12,7 @@ The three 32-pixel contact icons retain their commit-pinned SVGs and descriptive
 
 endr is a defense technology company developing independent verification infrastructure for mission-critical autonomy.
 
-Mission Assurance Lab is endr’s Physical AI Assurance department. It builds Tenal, a machine decision verifier. Tenal runs on real machines. It checks a machine’s consequential decisions against its approved authority. It acts when a decision exceeds that authority, keeps a reviewable record and shows what changed after an update.
+Mission Assurance Lab is endr’s Physical AI Assurance department. It builds Tenal, a machine decision verifier. Tenal is built for real machines. It checks a machine’s consequential decisions against its approved authority, acts when a decision exceeds that authority, keeps a reviewable record and shows what changed after an update.
 
 Use the full department name. Set the product name in Inter Medium in artwork. Keep the lowercase company wordmark and the symbol together. The organization line is “Ensuring humanity prevails.”
 

@@ -10,7 +10,7 @@ A machine has permission to take one route. A second route requires approval. If
 
 ## The record
 
-Mission Assurance Lab is endr’s Physical AI Assurance department. It builds Tenal, a machine decision verifier. Tenal runs on real machines. It checks a machine’s consequential decisions against its approved authority. It acts when a decision exceeds that authority, keeps a reviewable record and shows what changed after an update.
+Mission Assurance Lab is endr’s Physical AI Assurance department. It builds Tenal, a machine decision verifier. Tenal is built for real machines. It checks a machine’s consequential decisions against its approved authority, acts when a decision exceeds that authority, keeps a reviewable record and shows what changed after an update.
 
 A reviewer should be able to distinguish the request, the permission in force, the machine’s decision and the action that followed.
 
