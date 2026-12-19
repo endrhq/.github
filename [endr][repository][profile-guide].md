@@ -8,14 +8,20 @@ Use lowercase **endr** for the organization name and ordinary, unnumbered Markdo
 
 The three 32-pixel contact icons retain their commit-pinned SVGs and descriptive names for the website, email and X links. The company website uses its coastal opening. [Website](https://www.endrhq.com/)
 
-## Mission Assurance Lab
+## Company and product
 
-Link claims to public evidence where readers encounter them. The October 5 recordings show the validator checking two synthetic policy drafts. The evaluator protocol describes a planned comparison across six cases. Keep those scopes explicit and date evidence reviews against the underlying work. [Consistent draft](https://www.endrhq.com/mission-assurance-lab?example=consistent) · [Rejected draft](https://www.endrhq.com/mission-assurance-lab?example=rejected) · [Evaluator protocol](https://www.endrhq.com/mission-contract#note-protocol) · [Dated status record](<./[endr][repository][profile-status].md>)
+endr is a defense technology company developing independent verification infrastructure for mission-critical autonomy.
 
-Keep the three-step summary visible above the expandable Mermaid diagram. Explain who sets the task and authority limits, how workflows would be compared in simulation, and how a person would review the evidence before deciding whether a change should advance. Keep the diagram's accessible title and description. When the Mermaid changes, refresh the [standalone diagram](<./profile/brand-identity-v3/[endr][asset][evaluation-diagram].svg>) from the same source. The full-size link gives phone readers an unobstructed view of every label.
+Mission Assurance Lab is endr’s Physical AI Assurance department. It builds Tenal, a machine decision verifier. Tenal runs on real machines. It checks a machine’s consequential decisions against its approved authority. It acts when a decision exceeds that authority, keeps a reviewable record and shows what changed after an update.
 
-## Checking a revision
+Use the full department name. Set the product name in Inter Medium in artwork. Keep the lowercase company wordmark and the symbol together. The organization line is “Ensuring humanity prevails.”
 
-Verify that both READMEs match. Open the organization and repository pages signed out at desktop and phone widths. Check the banner's link name, the evidence destinations, the diagram and the contact links.
+## System map
 
-The September 26 guide records earlier artwork and diagram conventions. The October 12 identity revision introduced the outlined Inter wordmark on the coastal banner. [September guide](https://github.com/endrhq/.github/blob/050e56f6468545fa7dbc355aa734eaea08da2adc/%5Bendr%5D%5Brepository%5D%5Bprofile-guide%5D.md) · [October identity revision](https://github.com/endrhq/.github/commit/ef49a936a605a4254632bf873545a6451162c60e)
+The [wide map](<./profile/brand-identity-v3/[endr][asset][system-map].svg>) and [phone map](<./profile/brand-identity-v3/[endr][asset][system-map-mobile].svg>) use the supplied [identity v3 lockup](./profile/brand-identity-v3/logo-ivory.svg). Both show the company and its department. Assurance identifies the product. Systems Research identifies the research focus, Autonomy Under Constraint.
+
+Losing communications must never give a machine more authority.
+
+## Profile checks
+
+Keep the two READMEs identical. Use the same permanent image links in both so that each works from either directory. Check the banner, the phone and desktop maps, the [research question](<./[endr][repository][profile-status].md>) and the website, email and X links. Confirm the public overview and repository views at both widths after a profile change.
